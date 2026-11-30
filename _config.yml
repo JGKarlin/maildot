@@ -1,0 +1,4 @@
+# Settings for the project page at https://jgkarlin.github.io/maildot, which shows README.md.
+title: Mail Dot
+description: Dot, ChatGPT's always-on agent, inside Apple Mail.
+theme: jekyll-theme-primer
