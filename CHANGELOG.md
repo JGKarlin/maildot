@@ -2,6 +2,12 @@
 
 Each release lists what it fixes, what it adds and what it changes, newest first. While Mail Dot is in development, each release replaces the one before it on the [Releases page](https://github.com/JGKarlin/maildot/releases), so this page keeps the record of them all.
 
+## 0.4.241, 2 December 2026
+
+### Fixed
+
+- A message is no longer marked Replied when you have only started a reply.
+
 ## 0.4.240, 1 December 2026
 
 ### Fixed
