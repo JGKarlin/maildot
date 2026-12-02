@@ -4,7 +4,7 @@ Mail Dot brings Dot, ChatGPT's always-on agent, into Apple Mail on the Mac. Dot 
 
 **Mail Dot is free for personal and noncommercial use.** Download the installer from the [Releases page](https://github.com/JGKarlin/maildot/releases); it is signed and notarized, and it updates itself. Mail Dot is licensed under the PolyForm Noncommercial License. [What's new](CHANGELOG.md) lists what each release fixes and adds.
 
-<p align="center"><img src="docs/images/window-briefing.png" width="480" alt="The Mail Dot window for a thread of seven messages, in the Briefing view: Dot's question about which hall to book, with three suggested answers and a fourth choice, then what has been decided and what is still to decide. The state, Question for you, and the ⋯ menu are at the top. The bottom row offers No Reply Needed and Ask Dot on the left, and Call Dot and the settings gear on the right."></p>
+<p align="center"><img src="docs/images/window-briefing.png" width="288" alt="The Mail Dot window for a thread of seven messages, in the Briefing view: Dot's question about which hall to book, with three suggested answers and a fourth choice, then what has been decided and what is still to decide. The state, Question for you, and the ⋯ menu are at the top. The bottom row offers No Reply Needed and Ask Dot on the left, and Call Dot and the settings gear on the right."></p>
 
 ## Why Mail Dot
 
@@ -20,23 +20,23 @@ When an important message arrives, or when you open one, Mail Dot offers it to D
 
 Where the context does not settle the reply, Dot asks one question with concrete answers, and a single press answers it. Mail Dot keeps your answer so that Dot does not ask again, and shows a draft already written before any question.
 
-<p align="center"><img src="docs/images/reply-question.png" width="520" alt="Mail Dot's panel showing a question from Dot about a scheduling conflict, with three suggested answers and a fourth choice to write something else. Insert, Save Draft, Send and No Reply are at the bottom, with the settings gear at the bottom right."></p>
+<p align="center"><img src="docs/images/reply-question.png" width="312" alt="Mail Dot's panel showing a question from Dot about a scheduling conflict, with three suggested answers and a fourth choice to write something else. Insert, Save Draft, Send and No Reply are at the bottom, with the settings gear at the bottom right."></p>
 
 Mail Dot offers Dot only mail worth answering: bulk mail, mailing lists, receipts, account notices, one-time codes and automated messages stay out, and each account has its own switch for automatic drafts. Your drafting rules, such as how to open a message or how formal to be, go with every request, together with any notes on how to write to a particular person. A request you make yourself goes ahead of the automatic checks, and while Dot is starting the panel says how many requests are ahead of yours.
 
-<p align="center"><img src="docs/images/settings-drafting-rules.png" width="460" alt="The Drafting Rules tab of Mail Dot's settings, listing two rules that Dot applies to every draft, and beneath them a Sending section with the Confirm before sending checkbox ticked."></p>
+<p align="center"><img src="docs/images/settings-drafting-rules.png" width="276" alt="The Drafting Rules tab of Mail Dot's settings, listing two rules that Dot applies to every draft, and beneath them a Sending section with the Confirm before sending checkbox ticked."></p>
 
-<p align="center"><img src="docs/images/reply-queue-position.png" width="520" alt="Mail Dot's panel while Dot drafts a reply, with the status line reading: ChatGPT is starting Dot, 2 requests ahead of yours."></p>
+<p align="center"><img src="docs/images/reply-queue-position.png" width="312" alt="Mail Dot's panel while Dot drafts a reply, with the status line reading: ChatGPT is starting Dot, 2 requests ahead of yours."></p>
 
 ### Answers questions about your mail
 
 Ask Dot opens from Mail Dot's icon in any message's header, just below the date, from the Ask Dot button at the bottom of the Mail Dot window, or anywhere in Mail with Shift-Option-Command-F. It takes a question about your mailbox as a whole: a message to find ("the file Priya sent about the budget") or what your mail says about a matter ("when is the workshop, and who has confirmed?"). Filters narrow it by account, period, direction, correspondent and attachments. Dot answers in sentences, and every statement cites the message it rests on; each citation opens that message, and Mail Dot marks any that Mail does not hold. A line for each account says what Dot searched there, with a filled check where Mail Dot saw the search itself and an outlined one where it has only Dot's word. A history keeps earlier questions and answers.
 
-<p align="center"><img src="docs/images/ask-dot.png" width="680" alt="The Ask Dot bar with a question about a revised budget, an answer with numbered citations, three source messages, and a line for each of three accounts stating what was searched: a Work account with a filled check mark, and a Gmail and an iCloud account with outlined check marks."></p>
+<p align="center"><img src="docs/images/ask-dot.png" width="408" alt="The Ask Dot bar with a question about a revised budget, an answer with numbered citations, three source messages, and a line for each of three accounts stating what was searched: a Work account with a filled check mark, and a Gmail and an iCloud account with outlined check marks."></p>
 
 Gmail, iCloud and Outlook are searched on the provider's servers through their connectors. For every other account Mail Dot builds an encrypted search index on the Mac, covering only the folders you allow and kept in step with Mail. It holds each message's sender, date, subject and own text, without the quoted history. It finds messages by their words in any language, Japanese included. **Search by Meaning**, chosen per account under Accounts in Mail Dot's settings, adds embeddings made on the Mac by the language model built into macOS (which macOS may first download from Apple), so a question also finds messages that concern the same matter in different words. Each account's row shows its progress, and unticking it removes that account's embeddings. To read past mail while Mail is closed, Search by Meaning asks for Full Disk Access, which macOS grants only for the whole disk; Mail Dot reads only the Mail folder at `~/Library/Mail`, writes nothing there and skips junk and deleted mail. Without that access it reads through Mail, which works only while Mail is open.
 
-<p align="center"><img src="docs/images/settings-search-by-meaning.png" width="460" alt="The Accounts tab of Mail Dot's settings, with three columns of checkboxes headed Mail Dot, Auto replies and Search by Meaning. An iCloud account and a Gmail account, each read through Dot's connector, have no box in the third column. A Work account read through Mail has Search by Meaning ticked and shows a progress bar. A footnote states that Search by Meaning is not needed for Gmail or iCloud."></p>
+<p align="center"><img src="docs/images/settings-search-by-meaning.png" width="276" alt="The Accounts tab of Mail Dot's settings, with three columns of checkboxes headed Mail Dot, Auto replies and Search by Meaning. An iCloud account and a Gmail account, each read through Dot's connector, have no box in the third column. A Work account read through Mail has Search by Meaning ticked and shows a progress bar. A footnote states that Search by Meaning is not needed for Gmail or iCloud."></p>
 
 ### Reports on every thread
 
@@ -44,23 +44,23 @@ For each message it handles, Dot reports on the thread: how it began, how it dev
 
 The banner's Open Mail Dot button opens the Mail Dot window over the message. It shows the state at the top, beside the ⋯ menu, then what needs you (Dot's question or its draft), then where the matter stands, how the thread got there, any meeting the mail sets with a button that adds it to your calendar, and what Dot did. When you answer Dot's question, the matter moves to Decided at once. The buttons at the bottom fit the state: No Reply Needed, Open in Reply, Discard Draft and Ask Dot on the left, then Call Dot and the settings gear at the right.
 
-<p align="center"><img src="docs/images/window-briefing-draft.png" width="480" alt="The Mail Dot window for a single message with Dot's draft ready: the draft, a one-line account of the message, and a note that Dot checked the calendar. The state, Draft ready, and the ⋯ menu are at the top. The bottom row offers Open in Reply, Discard Draft and Ask Dot on the left, and Call Dot and the settings gear on the right."></p>
+<p align="center"><img src="docs/images/window-briefing-draft.png" width="288" alt="The Mail Dot window for a single message with Dot's draft ready: the draft, a one-line account of the message, and a note that Dot checked the calendar. The state, Draft ready, and the ⋯ menu are at the top. The bottom row offers Open in Reply, Discard Draft and Ask Dot on the left, and Call Dot and the settings gear on the right."></p>
 
 #### Three views
 
 Choose how the window lays out a report under Layout in Mail Dot's settings; the choice applies to every window.
 
-<p align="center"><img src="docs/images/settings-layout.png" width="460" alt="The Layout tab of Mail Dot's settings, headed Mail Dot window, with three cards to choose from: Briefing, one column, what needs you comes first; Storyline, the thread as a timeline, ending at your next step; Ledger, two panes in a wider window, each decision a row. Briefing is selected."></p>
+<p align="center"><img src="docs/images/settings-layout.png" width="276" alt="The Layout tab of Mail Dot's settings, headed Mail Dot window, with three cards to choose from: Briefing, one column, what needs you comes first; Storyline, the thread as a timeline, ending at your next step; Ledger, two panes in a wider window, each decision a row. Briefing is selected."></p>
 
 **Briefing**, the default and the view at the top of this page, is one column with what needs you first. It suits a quick decision.
 
 **Storyline** shows the thread as a timeline: what waits on you, then the message that began it, each development, the points decided and the latest message with any meeting, ending at your next step and its due date. It suits a long thread whose history matters.
 
-<p align="center"><img src="docs/images/window-storyline.png" width="480" alt="The Mail Dot window in the Storyline view: a line saying Maya asks for the hall by Monday, then a timeline from the origin on November 3 through the offer of two halls, the budget limit and the decisions of November 11, to this message with a planning call and an Add to Calendar button."></p>
+<p align="center"><img src="docs/images/window-storyline.png" width="288" alt="The Mail Dot window in the Storyline view: a line saying Maya asks for the hall by Monday, then a timeline from the origin on November 3 through the offer of two halls, the budget limit and the decisions of November 11, to this message with a planning call and an Add to Calendar button."></p>
 
 **Ledger** uses two panes in a wider window: the thread report (Origin, Development, Now) and what Dot did on the left, and each decision as a row on the right, marked decided or open with who and when. The decision that waits on you opens in place with Dot's question, its answers and a box for your reply. It suits a matter with many decisions, and needs about 820 by 730 points; on a smaller screen the window shows Briefing.
 
-<p align="center"><img src="docs/images/window-ledger.png" width="720" alt="The Mail Dot window in the Ledger view: on the left the thread report and what Dot did; on the right the decisions as rows, with Dates and Catering decided, the Hall marked as yours to decide with Dot's question and four answers opened beneath it and a box for telling Dot the answer, with Call Dot and Tell Dot beside it, Extra budget waiting on the hall, and a planning call with an Add to Calendar button."></p>
+<p align="center"><img src="docs/images/window-ledger.png" width="432" alt="The Mail Dot window in the Ledger view: on the left the thread report and what Dot did; on the right the decisions as rows, with Dates and Catering decided, the Hall marked as yours to decide with Dot's question and four answers opened beneath it and a box for telling Dot the answer, with Call Dot and Tell Dot beside it, Extra budget waiting on the hall, and a planning call with an Add to Calendar button."></p>
 
 ## Which accounts Mail Dot works with
 
@@ -75,7 +75,7 @@ Choose how the window lays out a report under Layout in Mail Dot's settings; the
 
 Under Accounts in Mail Dot's settings, a Gmail account that is not yet connected shows Use Gmail Connector…, an iCloud account Use iCloud Connector…, and an Outlook account Use Outlook Connector…. Each opens the connector's page in ChatGPT (Gmail asks for a Google sign-in, iCloud for an app-specific password created at Apple, Outlook for a Microsoft sign-in) and asks Dot to confirm. The row then moves from "Gmail connector not connected", "iCloud connector not connected" or "Outlook connector not connected" through "Asking Dot to confirm the connection…" to "Gmail, through Dot's Gmail connector", "iCloud, through Dot's iCloud connector" or "Outlook, through Dot's Outlook connector", or shows Dot's reason if it could not confirm. Mail sent to another address of a connected mailbox, such as an alias Mail knows, also goes through that connector.
 
-<p align="center"><img src="docs/images/settings-connectors.png" width="460" alt="The Accounts tab of Mail Dot's settings with a Gmail account and an iCloud account whose connectors are not yet connected, each showing only a button to use its connector, and a Work account read through Mail with Search by Meaning ticked."></p>
+<p align="center"><img src="docs/images/settings-connectors.png" width="276" alt="The Accounts tab of Mail Dot's settings with a Gmail account and an iCloud account whose connectors are not yet connected, each showing only a button to use its connector, and a Work account read through Mail with Search by Meaning ticked."></p>
 
 Below the accounts, a Calendars section offers each account's calendar connector: Google Calendar beside a Gmail account, iCloud Calendar for your Apple Account, and Outlook Calendar beside an Outlook account. Connect… opens the connector's page in ChatGPT and asks Dot to confirm it, so that Dot can read your schedule as well as add events, and the row turns Connected once Dot confirms.
 
@@ -110,7 +110,7 @@ Inside the one app are four parts: the Mail extension, which draws the banner, t
 
 In a reply window, the Mail Dot button in the toolbar opens the panel. Insert places Dot's draft at the head of the reply and leaves the quoted mail untouched; Save Draft also saves it to Drafts; No Reply dismisses it. Send places it, brings Mail forward and asks for one confirmation naming the recipients, after which Mail sends the message; Command-Return chooses Send. With **Confirm before sending** turned off under Drafting Rules in the settings, your press of Send is the confirmation; a send Dot prepared during a voice call always waits for your confirmation on the Mac. Dot has no tool that can confirm a send, a message changed after confirmation is not sent, and text inside a message can never authorise an action. The field beneath takes a typed instruction for revising the draft, which Tell Dot sends, and Call Dot opens a voice call for the same purpose.
 
-<p align="center"><img src="docs/images/reply-draft-ready.png" width="520" alt="Mail Dot's panel in a reply window, showing a draft that Dot has written and a Version switcher showing 2 of 2, with buttons to insert it, save it as a draft, send it or decline to reply, with the settings gear at the right of that row, and beneath them a box for telling Dot how to revise it, with Call Dot and Tell Dot beside it."></p>
+<p align="center"><img src="docs/images/reply-draft-ready.png" width="312" alt="Mail Dot's panel in a reply window, showing a draft that Dot has written and a Version switcher showing 2 of 2, with buttons to insert it, save it as a draft, send it or decline to reply, with the settings gear at the right of that row, and beneath them a box for telling Dot how to revise it, with Call Dot and Tell Dot beside it."></p>
 
 Mail Dot's settings open from the gear at the bottom right of every Mail Dot panel, including the Mail Dot window and the reply panel: Accounts, Drafting Rules (with Sending), Layout and Connection.
 
@@ -130,7 +130,7 @@ Download the installer, a file named like `Mail-Dot-0.4.241.pkg`, from the [Rele
 
 Set Up Mail Dot shows five steps and opens again by itself whenever Mail Dot starts before setup is complete.
 
-<p align="center"><img src="docs/images/setup.png" width="520" alt="The Set Up Mail Dot window with three steps completed. The fourth, connecting Mail Dot to Dot, is under way: Dot has created the connection and the key. The fifth, Connect your accounts, is already open beside it and lists a Gmail account and its Google Calendar as connected, an iCloud Mail account being checked, iCloud Calendar and a Work account with Connect buttons, and a Later button. A Remove Mail Dot button sits at the bottom left."></p>
+<p align="center"><img src="docs/images/setup.png" width="312" alt="The Set Up Mail Dot window with three steps completed. The fourth, connecting Mail Dot to Dot, is under way: Dot has created the connection and the key. The fifth, Connect your accounts, is already open beside it and lists a Gmail account and its Google Calendar as connected, an iCloud Mail account being checked, iCloud Calendar and a Work account with Connect buttons, and a Later button. A Remove Mail Dot button sits at the bottom left."></p>
 
 The first three are permissions only you can give: Turn on Accessibility for Mail Dot, so that it can write to Dot in ChatGPT and start calls; Allow Mail Dot to work with Mail, so that it can read the messages you choose and place Dot's drafts (Mail must be open for macOS to ask); and Turn on Mail Dot in Mail, the extension switch in the next step.
 
@@ -142,13 +142,13 @@ The fifth, Connect your accounts, appears once the permissions are in place, whi
 
 macOS installs a Mail extension switched off, and only you can switch it on. In Mail, choose Mail > Settings, click Extensions, and select the Mail Dot checkbox. The setup window's Open Mail button leads there.
 
-<p align="center"><img src="docs/images/mail-settings-extensions.png" width="560" alt="Mail's Settings window on the Extensions tab, with the Mail Dot checkbox selected in the list on the left and, on the right, Mail Dot 0.4.217 with its permissions to read email contents and to modify messages."></p>
+<p align="center"><img src="docs/images/mail-settings-extensions.png" width="336" alt="Mail's Settings window on the Extensions tab, with the Mail Dot checkbox selected in the list on the left and, on the right, Mail Dot 0.4.217 with its permissions to read email contents and to modify messages."></p>
 
 ### 4. Check the Connection tab
 
 In Mail, choose File ▸ New Message, click the Mail Dot button in the new message's toolbar, then click the gear at the bottom right and choose Connection. Mail should read Allowed, Accessibility On and Dot Connected, each with a green check. ChatGPT reads Open (running) in green, or Closed in grey, which is not a fault, since the app is needed only for calls.
 
-<p align="center"><img src="docs/images/settings-connection.png" width="460" alt="The Connection tab of Mail Dot's settings, with four lines marked in green: Mail allowed, Accessibility on, ChatGPT open, and Dot connected. The ChatGPT line states that the app needs to be open only for a call with Dot."></p>
+<p align="center"><img src="docs/images/settings-connection.png" width="276" alt="The Connection tab of Mail Dot's settings, with four lines marked in green: Mail allowed, Accessibility on, ChatGPT open, and Dot connected. The ChatGPT line states that the app needs to be open only for a call with Dot."></p>
 
 A line that needs attention is orange and has a button that leads to the fix: Allow… for Mail, Open Settings… for Accessibility, Set Up… or Show Setup for Dot when setup is incomplete or stopped, and Check Again when Dot is not answering.
 
@@ -175,7 +175,7 @@ On the Mac, quit Mail, open Mail Dot from Applications, and click Remove Mail Do
 
 It also resets the permissions it was given. Where other accounts on the Mac use Mail Dot, the app stays in Applications for them.
 
-<p align="center"><img src="docs/images/remove-mail-dot.png" width="360" alt="Mail Dot's own window, showing that the extension is on in Mail, the Remove Mail Dot button, the version, the copyright line and links to the project page and the tip jar."></p>
+<p align="center"><img src="docs/images/remove-mail-dot.png" width="216" alt="Mail Dot's own window, showing that the extension is on in Mail, the Remove Mail Dot button, the version, the copyright line and links to the project page and the tip jar."></p>
 
 In your accounts, setup created four items, each named "Mail Dot (*name*)", where *name* is the Mac account's short name; Mail Dot cannot delete them. Once it is removed, its window lists them with an Open button for each: the tunnel, under [Tunnels](https://platform.openai.com/settings/organization/tunnels), and its restricted key, under [API keys](https://platform.openai.com/settings/organization/api-keys), on OpenAI's platform; and the Mail Dot plugin and the scheduled task "Mail Dot (*name*) · Keep connected" in ChatGPT. Delete all four. The tunnel and key stay valid on OpenAI's side until you do.
 
