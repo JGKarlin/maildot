@@ -2,6 +2,16 @@
 
 Each release lists what it fixes, what it adds and what it changes, newest first. While Mail Dot is in development, each release replaces the one before it on the [Releases page](https://github.com/JGKarlin/maildot/releases), so this page keeps the record of them all.
 
+## 0.4.244, 3 December 2026
+
+### Fixed
+
+- Ask Dot lists its sources properly, and a source Dot read through a connector opens in Mail.
+
+### New
+
+- When a thread moves a meeting already on your calendar, the Mail Dot window offers Update Calendar.
+
 ## 0.4.242, 3 December 2026
 
 ### Fixed
