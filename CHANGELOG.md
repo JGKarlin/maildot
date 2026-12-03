@@ -2,6 +2,16 @@
 
 Each release lists what it fixes, what it adds and what it changes, newest first. While Mail Dot is in development, each release replaces the one before it on the [Releases page](https://github.com/JGKarlin/maildot/releases), so this page keeps the record of them all.
 
+## 0.4.246, 3 December 2026
+
+### Fixed
+
+- Setup no longer stops at step 4 with ChatGPT for Mac 26.1123 and later.
+
+### Changed
+
+- Drafts are pasted into Mail instead of typed, so they work with any keyboard layout; your clipboard is given back afterwards.
+
 ## 0.4.244, 3 December 2026
 
 ### Fixed
