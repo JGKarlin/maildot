@@ -2,7 +2,9 @@
 
 Mail Dot brings Dot, ChatGPT's always-on agent, into Apple Mail on the Mac. Dot runs in the cloud on its own computer and keeps working between conversations, and Mail Dot gives it a private connection to your mail. Dot drafts replies that draw on the whole correspondence, answers questions about your mail in plain language with the messages it relied on, and reports on each thread so that you can see at a glance what is decided, what is open and what waits on you. You stay in Mail throughout, and nothing is sent until you press Send.
 
-**Mail Dot is free for personal and noncommercial use.** Download the installer from the [Releases page](https://github.com/JGKarlin/maildot/releases); it is signed and notarized, and it updates itself. Mail Dot is licensed under the PolyForm Noncommercial License. [What's new](CHANGELOG.md) lists what each release fixes and adds.
+Download the signed, notarized installer from the [Releases page](https://github.com/JGKarlin/maildot/releases). [What's new](CHANGELOG.md) lists what each release fixes and adds.
+
+**For future releases under the [Mail Dot Personal Use License](LICENSE): free for personal use.** Business and institutional use, including university work, requires a separate written license, even if users install Mail Dot on their own Macs. [Contact Hooner LLC](mailto:mail_dot@icloud.com) for team evaluations, deployment, or product integration. Previously released downloads keep [their original license](https://github.com/JGKarlin/maildot/blob/c4f3745f483d3964f0fac593f99832d5551190bd/LICENSE).
 
 <p align="center"><img src="docs/images/window-briefing.png" width="288" alt="The Mail Dot window for a thread of seven messages, in the Briefing view: Dot's question about which hall to book, with three suggested answers and a fourth choice, then what has been decided and what is still to decide. The state, Question for you, and the ⋯ menu are at the top. The bottom row offers No Reply Needed and Ask Dot on the left, and Call Dot and the settings gear on the right."></p>
 
@@ -181,10 +183,10 @@ In your accounts, setup created four items, each named "Mail Dot (*name*)", wher
 
 ## Support, credits and licence
 
-Report problems on the [Issues page](https://github.com/JGKarlin/maildot/issues), without the text of real mail or any key; [SECURITY.md](SECURITY.md) explains how to report a security problem privately. Other enquiries, including commercial licences: [mail_dot@icloud.com](mailto:mail_dot@icloud.com). Mail Dot is free for noncommercial use; if you find it useful, you may [leave a tip](https://donate.stripe.com/6oU4gA7Qm7Gl3103T333W00).
+Report problems on the [Issues page](https://github.com/JGKarlin/maildot/issues), without the text of real mail or any key; [SECURITY.md](SECURITY.md) explains how to report a security problem privately. Other enquiries, including commercial licences: [mail_dot@icloud.com](mailto:mail_dot@icloud.com). If you find Mail Dot useful, you may [leave a tip](https://donate.stripe.com/6oU4gA7Qm7Gl3103T333W00).
 
 © 2026 Hooner LLC. Developed by Jason G. Karlin.
 
-Mail Dot is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE), which permits use, modification and sharing for noncommercial purposes, including personal use, research, and use by educational, charitable and public organisations, but not commercial use. It includes software by others under their own licences ([NOTICE](NOTICE)): OpenAI's `tunnel-client` under the Apache License 2.0; SQLCipher 4.20.0, Copyright (c) 2025, ZETETIC LLC. All rights reserved. Used under the SQLCipher Community Edition Open Source License. https://www.zetetic.net/sqlcipher/; and Sparkle 2.10.1 under the MIT License.
+The [Mail Dot Personal Use License](LICENSE) applies to future releases expressly shipped with it. Previously released downloads retain the [PolyForm Noncommercial License 1.0.0](https://github.com/JGKarlin/maildot/blob/c4f3745f483d3964f0fac593f99832d5551190bd/LICENSE) under which they were distributed. Mail Dot includes software by others under their own licences ([NOTICE](NOTICE)): OpenAI's `tunnel-client` under the Apache License 2.0; SQLCipher 4.20.0, Copyright (c) 2025, ZETETIC LLC. All rights reserved. Used under the SQLCipher Community Edition Open Source License. https://www.zetetic.net/sqlcipher/; and Sparkle 2.10.1 under the MIT License.
 
 Mail Dot is an independent project, not made or endorsed by OpenAI or Apple, and is provided as it is, without warranty of any kind. ChatGPT is a trademark of OpenAI. Apple, Mail, macOS and iCloud are trademarks of Apple Inc. Gmail and Google Workspace are trademarks of Google LLC. Their use here describes compatibility and implies no affiliation or endorsement.
