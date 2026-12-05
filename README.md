@@ -97,7 +97,7 @@ Mail is handled in two places only: by Dot, and on the Mac. What Dot receives di
 
 Mail Dot does not call the OpenAI API, contains no language model and uses no API credits. The reasoning is done by your own Dot, in your ChatGPT account, with the memory, connectors and schedule it already has. Mail Dot is the bridge between that Dot and Apple Mail.
 
-The bridge is a private connection that OpenAI calls a Secure MCP Tunnel. A small helper on the Mac offers Dot a fixed set of tools: to read the message you shared, to read and search mail in the folders you allow, to propose a draft, to report on a thread and to ask you a question. OpenAI's open-source `tunnel-client`, included in the app, opens an outbound connection to OpenAI, and Dot reaches the helper through it as a private plugin in your ChatGPT account. The Mac accepts no incoming connections, and the key that runs the connection can do nothing else and does not expire; Mail Dot keeps it in the Keychain.
+The bridge is a private connection that OpenAI calls a Secure MCP Tunnel. A small helper on the Mac offers Dot a fixed set of tools: to read the message you shared, to read and search mail in the folders you allow, to propose a draft, to report on a thread and to ask you a question. OpenAI's open-source `tunnel-client`, included in the app, opens an outbound connection to OpenAI, and Dot reaches the helper through it as a private plugin in your ChatGPT account. Setup has Dot create the connection in your OpenAI account, with a key that runs only that connection. The Mac accepts no incoming connections, and the key can do nothing else and does not expire; it reaches Mail Dot encrypted, so no page shows it, and Mail Dot keeps it in the Keychain.
 
 ```
 Apple Mail  <->  Mail Dot on the Mac  <->  tunnel-client  ==outbound==>  OpenAI tunnel  <->  Dot in ChatGPT
@@ -122,41 +122,74 @@ A Mac with Apple silicon running macOS 14 or later (developed and tested on macO
 
 ## Installation and setup
 
-Installation takes five steps, and Mail Dot checks each one for itself.
+Mail Dot's setup window takes you through each step in order and checks each one for itself. The steps below follow that window. It numbers its own steps 1 to 5, which are steps 2 to 6 here.
 
-### 1. Run the installer
+### Before you start
 
-Download the installer, a file named like `Mail-Dot-0.4.247.pkg`, from the [Releases page](https://github.com/JGKarlin/maildot/releases); its SHA-256 checksum is in the release notes. Quit Mail, then open the installer and follow it; it will not continue while Mail is open. It places Mail Dot in Applications and opens it.
+- A Mac with Apple silicon running macOS 14 or later, and Apple Mail with at least one account.
+- The ChatGPT app for Mac, signed in to a plan that includes Dot, with Dot allowed to work on this Mac. Setup has Dot work on the Mac and in your browser.
+- An OpenAI Platform account at platform.openai.com, where Dot creates Mail Dot's private connection. A ChatGPT workspace that does not allow custom plugins cannot complete setup.
+- For Gmail, iCloud or Outlook, the account's connector in ChatGPT. Step 6 opens it for you.
 
-### 2. Follow the setup window
+### 1. Install Mail Dot
 
-Set Up Mail Dot shows five steps and opens again by itself whenever Mail Dot starts before setup is complete.
+Download the installer, a file named like `Mail-Dot-0.4.247.pkg`, from the [Releases page](https://github.com/JGKarlin/maildot/releases); its SHA-256 checksum is in the release notes. Quit Mail, then open the installer and follow it; it will not continue while Mail is open. When it finishes, Mail Dot opens its setup window, Set Up Mail Dot. The window opens again by itself whenever Mail Dot starts before setup is complete.
 
-<p align="center"><img src="docs/images/setup.png" width="312" alt="The Set Up Mail Dot window with three steps completed. The fourth, connecting Mail Dot to Dot, is under way: Dot has created the connection and the key. The fifth, Connect your accounts, is already open beside it and lists a Gmail account and its Google Calendar as connected, an iCloud Mail account being checked, iCloud Calendar and a Work account with Connect buttons, and a Later button. A Remove Mail Dot button sits at the bottom left."></p>
+### 2. Turn on Accessibility for Mail Dot
 
-The first three are permissions only you can give: Turn on Accessibility for Mail Dot, so that it can write to Dot in ChatGPT and start calls; Allow Mail Dot to work with Mail, so that it can read the messages you choose and place Dot's drafts (Mail must be open for macOS to ask); and Turn on Mail Dot in Mail, the extension switch in the next step.
+Press Open System Settings, and turn on Mail Dot under Privacy & Security, Accessibility. Mail Dot uses it to write to Dot in ChatGPT and to start calls with Dot.
 
-The fourth, Connect Mail Dot to Dot, begins when you press Ask Dot to Connect. Mail Dot opens ChatGPT and asks Dot to create a private connection in your OpenAI account and a key that runs only that connection and never expires, hand the key to Mail Dot encrypted, for the Keychain, so that no page shows it, and add Mail Dot to ChatGPT as a private plugin. You press Create once, on OpenAI's page in your browser: the window tells you when, and Continue then lets Dot finish. If OpenAI asks you to sign in, the window says so in the same way. The window shows each stage, and setup ends on Mail Dot's own checks, not on Dot's word: both of Dot's subscriptions present, a drafting test and a settings test answered, and Keep connected run once. Dot reads no mail during setup. You may be asked to approve Mail Dot's tools in ChatGPT. If ChatGPT is signed out or has no Dot, a permission was refused, or Dot stops, the window says what to do.
+### 3. Allow Mail Dot to work with Mail
 
-The fifth, Connect your accounts, appears once the permissions are in place, while Dot's connection is still being made. It lists the accounts found in Mail, Gmail, iCloud and Outlook first, each with its calendar. Connect… opens the connector's page in ChatGPT, or for any other account the choice of folders to read through Mail, and each row turns Connected once Dot confirms it. Later puts the step aside; the accounts stay to connect under Accounts in the settings.
+Press Continue. Mail Dot opens Mail if it is not already open, and macOS asks whether Mail Dot may control Mail; allow it. Mail Dot uses this to read the messages you choose and to place Dot's drafts. If it was refused, the window says how to turn it on in System Settings, under Automation.
 
-### 3. Turn on the extension in Mail
+### 4. Turn on Mail Dot in Mail
 
-macOS installs a Mail extension switched off, and only you can switch it on. In Mail, choose Mail > Settings, click Extensions, and select the Mail Dot checkbox. The setup window's Open Mail button leads there.
+macOS installs a Mail extension switched off, and only you can switch it on. Press Open Mail, or in Mail choose Mail > Settings and click Extensions, then select the Mail Dot checkbox.
 
 <p align="center"><img src="docs/images/mail-settings-extensions.png" width="336" alt="Mail's Settings window on the Extensions tab, with the Mail Dot checkbox selected in the list on the left and, on the right, Mail Dot 0.4.217 with its permissions to read email contents and to modify messages."></p>
 
-### 4. Check the Connection tab
+### 5. Connect Mail Dot to Dot
 
-In Mail, choose File ▸ New Message, click the Mail Dot button in the new message's toolbar, then click the gear at the bottom right and choose Connection. Mail should read Allowed, Accessibility On and Dot Connected, each with a green check. ChatGPT reads Open (running) in green, or Closed in grey, which is not a fault, since the app is needed only for calls.
+Press Ask Dot to Connect. Mail Dot opens ChatGPT and asks Dot to set up Mail Dot's connection, and the window shows each stage as Dot works.
+
+<p align="center"><img src="docs/images/setup-connect.png" width="312" alt="The Set Up Mail Dot window with its first three steps done. The fourth, Connect Mail Dot to Dot, says that Dot creates a private connection on your OpenAI account and a key that runs only that connection, that Mail Dot keeps the key in your Keychain and Dot reads none of your mail during setup, and that you press Create once in your browser when Mail Dot tells you. Below is the Ask Dot to Connect button."></p>
+
+When something needs you, the stage it waits at carries an arrow and a line that says what to do:
+
+- When the window says "In your browser, press Create on OpenAI's page. Then press Continue.", press Create on the page OpenAI shows in your browser, then press Continue in the setup window. This happens once.
+- If it says "In your browser, sign in to OpenAI. Then press Continue.", sign in, then press Continue.
+- If it says "In ChatGPT, answer the question about your organization.", answer it in ChatGPT; setup then goes on by itself.
+- If it says "ChatGPT is waiting for you. Look at what it wrote, then press Continue.", do what ChatGPT asks, then press Continue.
+- If ChatGPT asks you to approve Mail Dot's tools, approve them in ChatGPT.
+
+<p align="center"><img src="docs/images/setup-create.png" width="312" alt="The Set Up Mail Dot window during the fourth step: Dot started is done, and Connection created carries an arrow with the line In your browser, press Create on OpenAI's page. Then press Continue, and a Continue button. The stages still to come are listed below it."></p>
+
+With some versions of ChatGPT, Dot asks in its chat instead, and you also press Create and Copy for the key on OpenAI's page. Setup finishes on Mail Dot's own checks, not on Dot's word, and the window then says "Mail Dot is connected to Dot." with an Open Mail button. Dot reads none of your mail during setup.
+
+### 6. Connect your accounts
+
+The last step, Connect your accounts, appears once the permissions are in place, so you can work through it while Dot is still connecting. It lists the accounts found in Mail, Gmail, iCloud and Outlook first, each with its calendar. Press Connect… beside each one. For Gmail, iCloud and Outlook it opens the connector's page in ChatGPT; for any other account it asks which folders Mail Dot may read through Mail. A row turns Connected once Dot confirms it.
+
+<p align="center"><img src="docs/images/setup-accounts.png" width="312" alt="The Set Up Mail Dot window with the fifth step, Connect your accounts, open while the fourth is still running. It lists a Gmail account and its Google Calendar as Connected, an iCloud Mail account being checked, and iCloud Calendar and a Work account with Connect buttons, with a Later button below."></p>
+ Later puts the step aside, and you can connect accounts at any time under Accounts in Mail Dot's settings, described in [Which accounts Mail Dot works with](#which-accounts-mail-dot-works-with).
+
+### 7. Check the Connection tab
+
+In Mail, choose File ▸ New Message, click the Mail Dot button in the new message's toolbar, then click the gear at the bottom right and choose Connection. Mail should read Allowed, Accessibility On and Dot Connected, each with a green check. ChatGPT reads Open in green, or Closed in grey, which is not a fault, since ChatGPT needs to be open only for calls.
 
 <p align="center"><img src="docs/images/settings-connection.png" width="276" alt="The Connection tab of Mail Dot's settings, with four lines marked in green: Mail allowed, Accessibility on, ChatGPT open, and Dot connected. The ChatGPT line states that the app needs to be open only for a call with Dot."></p>
 
-A line that needs attention is orange and has a button that leads to the fix: Allow… for Mail, Open Settings… for Accessibility, Set Up… or Show Setup for Dot when setup is incomplete or stopped, Check Again when Dot is not answering, and Replace Key… when the Dot line reads Key not accepted because OpenAI no longer takes Mail Dot's key. Replace Key… has Dot make a new key for the same connection; nothing else is changed. Where setup recorded an expiry date for the key, the Dot line shows it in the key's last fourteen days, with Replace Key…; for a connection set up by an earlier version, Mail Dot asks Dot to set its key to never expire.
+A line that needs attention is orange and has a button that leads to the fix: Allow… for Mail, Open Settings… for Accessibility, Set Up… or Show Setup for Dot when setup is incomplete or stopped, Check Again when Dot is not answering, and Replace Key… when the Dot line reads Key not accepted because OpenAI no longer takes Mail Dot's key. Replace Key… has Dot make a new key for the same connection; nothing else is changed. Where setup recorded an expiry date for the key, the Dot line shows it in the key's last fourteen days, with Replace Key….
 
-### 5. Connect mail accounts
+### If setup stops
 
-If you chose Later in setup, or to add an account afterwards, click Accounts and turn on each account with its Mail Dot checkbox. Use Gmail Connector… for Gmail, Use iCloud Connector… for iCloud and Use Outlook Connector… for Outlook; any other account is read through Mail, in the folders you choose with its Connect… button. Under Calendars, Connect… adds each account's calendar.
+- **"Dot has not reached Mail Dot. ChatGPT most likely needs to restart to see Mail Dot's setup tool."** Press Restart ChatGPT. Mail Dot asks Dot to connect as soon as ChatGPT is back. The window may also say this before you start, when ChatGPT was already open.
+- **"Dot has not answered since …"** Press Show ChatGPT and look at what Dot wrote there. It is usually an approval, a sign-in page, or Dot not yet allowed to work on this Mac. Then press Ask Dot to Continue; nothing is created twice.
+- **"Mail Dot could not reach Dot in ChatGPT."** Sign in to ChatGPT with an account whose plan includes Dot, then press the button again.
+- **"ChatGPT is not installed."** Press Get ChatGPT.
+
+If none of these helps, report it on the [Issues page](https://github.com/JGKarlin/maildot/issues), without the text of any mail or any key.
 
 ## Automatic updates
 
