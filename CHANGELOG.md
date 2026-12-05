@@ -2,6 +2,17 @@
 
 Each release lists what it fixes, what it adds and what it changes, newest first. While Mail Dot is in development, each release replaces the one before it on the [Releases page](https://github.com/JGKarlin/maildot/releases), so this page keeps the record of them all.
 
+## 0.4.247, 5 December 2026
+
+### New
+
+- Setup makes a key that only runs Mail Dot's connection and never expires. You press Create once on OpenAI's page, then Continue, and the setup window tells you what to do at each step that needs you.
+- Mail Dot warns before a recorded key expiry, and shows Key not accepted with Replace Key… when OpenAI refuses its key.
+
+### Changed
+
+- Existing installations switch their key to one that never expires.
+
 ## 0.4.246, 3 December 2026
 
 ### Fixed

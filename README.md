@@ -97,7 +97,7 @@ Mail is handled in two places only: by Dot, and on the Mac. What Dot receives di
 
 Mail Dot does not call the OpenAI API, contains no language model and uses no API credits. The reasoning is done by your own Dot, in your ChatGPT account, with the memory, connectors and schedule it already has. Mail Dot is the bridge between that Dot and Apple Mail.
 
-The bridge is a private connection that OpenAI calls a Secure MCP Tunnel. A small helper on the Mac offers Dot a fixed set of tools: to read the message you shared, to read and search mail in the folders you allow, to propose a draft, to report on a thread and to ask you a question. OpenAI's open-source `tunnel-client`, included in the app, opens an outbound connection to OpenAI, and Dot reaches the helper through it as a private plugin in your ChatGPT account. The Mac accepts no incoming connections, and the key that runs the connection can do nothing else; Mail Dot keeps it in the Keychain.
+The bridge is a private connection that OpenAI calls a Secure MCP Tunnel. A small helper on the Mac offers Dot a fixed set of tools: to read the message you shared, to read and search mail in the folders you allow, to propose a draft, to report on a thread and to ask you a question. OpenAI's open-source `tunnel-client`, included in the app, opens an outbound connection to OpenAI, and Dot reaches the helper through it as a private plugin in your ChatGPT account. The Mac accepts no incoming connections, and the key that runs the connection can do nothing else and does not expire; Mail Dot keeps it in the Keychain.
 
 ```
 Apple Mail  <->  Mail Dot on the Mac  <->  tunnel-client  ==outbound==>  OpenAI tunnel  <->  Dot in ChatGPT
@@ -126,7 +126,7 @@ Installation takes five steps, and Mail Dot checks each one for itself.
 
 ### 1. Run the installer
 
-Download the installer, a file named like `Mail-Dot-0.4.244.pkg`, from the [Releases page](https://github.com/JGKarlin/maildot/releases); its SHA-256 checksum is in the release notes. Quit Mail, then open the installer and follow it; it will not continue while Mail is open. It places Mail Dot in Applications and opens it.
+Download the installer, a file named like `Mail-Dot-0.4.247.pkg`, from the [Releases page](https://github.com/JGKarlin/maildot/releases); its SHA-256 checksum is in the release notes. Quit Mail, then open the installer and follow it; it will not continue while Mail is open. It places Mail Dot in Applications and opens it.
 
 ### 2. Follow the setup window
 
@@ -136,7 +136,7 @@ Set Up Mail Dot shows five steps and opens again by itself whenever Mail Dot sta
 
 The first three are permissions only you can give: Turn on Accessibility for Mail Dot, so that it can write to Dot in ChatGPT and start calls; Allow Mail Dot to work with Mail, so that it can read the messages you choose and place Dot's drafts (Mail must be open for macOS to ask); and Turn on Mail Dot in Mail, the extension switch in the next step.
 
-The fourth, Connect Mail Dot to Dot, starts by itself. Mail Dot opens ChatGPT and asks Dot to create a private connection in your OpenAI account and a key that runs only that connection, hand the key to Mail Dot for the Keychain, and add Mail Dot to ChatGPT as a private plugin. The window shows each stage, and setup ends on Mail Dot's own checks, not on Dot's word: both of Dot's subscriptions present, a drafting test and a settings test answered, and Keep connected run once. Dot reads no mail during setup. You may be asked to sign in to OpenAI and to approve Mail Dot's tools in ChatGPT. If ChatGPT is signed out or has no Dot, a permission was refused, or Dot stops, the window says what to do.
+The fourth, Connect Mail Dot to Dot, begins when you press Ask Dot to Connect. Mail Dot opens ChatGPT and asks Dot to create a private connection in your OpenAI account and a key that runs only that connection and never expires, hand the key to Mail Dot encrypted, for the Keychain, so that no page shows it, and add Mail Dot to ChatGPT as a private plugin. You press Create once, on OpenAI's page in your browser: the window tells you when, and Continue then lets Dot finish. If OpenAI asks you to sign in, the window says so in the same way. The window shows each stage, and setup ends on Mail Dot's own checks, not on Dot's word: both of Dot's subscriptions present, a drafting test and a settings test answered, and Keep connected run once. Dot reads no mail during setup. You may be asked to approve Mail Dot's tools in ChatGPT. If ChatGPT is signed out or has no Dot, a permission was refused, or Dot stops, the window says what to do.
 
 The fifth, Connect your accounts, appears once the permissions are in place, while Dot's connection is still being made. It lists the accounts found in Mail, Gmail, iCloud and Outlook first, each with its calendar. Connect… opens the connector's page in ChatGPT, or for any other account the choice of folders to read through Mail, and each row turns Connected once Dot confirms it. Later puts the step aside; the accounts stay to connect under Accounts in the settings.
 
@@ -152,7 +152,7 @@ In Mail, choose File ▸ New Message, click the Mail Dot button in the new messa
 
 <p align="center"><img src="docs/images/settings-connection.png" width="276" alt="The Connection tab of Mail Dot's settings, with four lines marked in green: Mail allowed, Accessibility on, ChatGPT open, and Dot connected. The ChatGPT line states that the app needs to be open only for a call with Dot."></p>
 
-A line that needs attention is orange and has a button that leads to the fix: Allow… for Mail, Open Settings… for Accessibility, Set Up… or Show Setup for Dot when setup is incomplete or stopped, and Check Again when Dot is not answering.
+A line that needs attention is orange and has a button that leads to the fix: Allow… for Mail, Open Settings… for Accessibility, Set Up… or Show Setup for Dot when setup is incomplete or stopped, Check Again when Dot is not answering, and Replace Key… when the Dot line reads Key not accepted because OpenAI no longer takes Mail Dot's key. Replace Key… has Dot make a new key for the same connection; nothing else is changed. Where setup recorded an expiry date for the key, the Dot line shows it in the key's last fourteen days, with Replace Key…; for a connection set up by an earlier version, Mail Dot asks Dot to set its key to never expire.
 
 ### 5. Connect mail accounts
 
