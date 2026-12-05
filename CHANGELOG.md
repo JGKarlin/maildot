@@ -2,6 +2,16 @@
 
 Each release lists what it fixes, what it adds and what it changes, newest first. While Mail Dot is in development, each release replaces the one before it on the [Releases page](https://github.com/JGKarlin/maildot/releases), so this page keeps the record of them all.
 
+## 0.4.249, 5 December 2026
+
+### Fixed
+
+- A message's status in a long conversation updates by itself, instead of staying at an old state such as "Checking · 4 ahead" until you click away.
+
+### Changed
+
+- Mail Dot includes OpenAI's tunnel client 0.0.22, in place of 0.0.20.
+
 ## 0.4.247, 5 December 2026
 
 ### New

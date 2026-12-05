@@ -97,7 +97,7 @@ Mail is handled in two places only: by Dot, and on the Mac. What Dot receives di
 
 Mail Dot does not call the OpenAI API, contains no language model and uses no API credits. The reasoning is done by your own Dot, in your ChatGPT account, with the memory, connectors and schedule it already has. Mail Dot is the bridge between that Dot and Apple Mail.
 
-The bridge is a private connection that OpenAI calls a Secure MCP Tunnel. A small helper on the Mac offers Dot a fixed set of tools: to read the message you shared, to read and search mail in the folders you allow, to propose a draft, to report on a thread and to ask you a question. OpenAI's open-source `tunnel-client`, included in the app, opens an outbound connection to OpenAI, and Dot reaches the helper through it as a private plugin in your ChatGPT account. Setup has Dot create the connection in your OpenAI account, with a key that runs only that connection. The Mac accepts no incoming connections, and the key can do nothing else and does not expire; it reaches Mail Dot encrypted, so no page shows it, and Mail Dot keeps it in the Keychain.
+The bridge is a private connection that OpenAI calls a Secure MCP Tunnel. A small helper on the Mac offers Dot a fixed set of tools: to read the message you shared, to read and search mail in the folders you allow, to propose a draft, to report on a thread and to ask you a question. OpenAI's open-source [`tunnel-client`](https://github.com/openai/tunnel-client/releases/tag/v0.0.22), version 0.0.22, included in the app, opens an outbound connection to OpenAI, and Dot reaches the helper through it as a private plugin in your ChatGPT account. Setup has Dot create the connection in your OpenAI account, with a key that runs only that connection. The Mac accepts no incoming connections, and the key can do nothing else and does not expire; it reaches Mail Dot encrypted, so no page shows it, and Mail Dot keeps it in the Keychain.
 
 ```
 Apple Mail  <->  Mail Dot on the Mac  <->  tunnel-client  ==outbound==>  OpenAI tunnel  <->  Dot in ChatGPT
@@ -133,7 +133,7 @@ Mail Dot's setup window takes you through each step in order and checks each one
 
 ### 1. Install Mail Dot
 
-Download the installer, a file named like `Mail-Dot-0.4.247.pkg`, from the [Releases page](https://github.com/JGKarlin/maildot/releases); its SHA-256 checksum is in the release notes. Quit Mail, then open the installer and follow it; it will not continue while Mail is open. When it finishes, Mail Dot opens its setup window, Set Up Mail Dot. The window opens again by itself whenever Mail Dot starts before setup is complete.
+Download the installer, a file named like `Mail-Dot-0.4.249.pkg`, from the [Releases page](https://github.com/JGKarlin/maildot/releases); its SHA-256 checksum is in the release notes. Quit Mail, then open the installer and follow it; it will not continue while Mail is open. When it finishes, Mail Dot opens its setup window, Set Up Mail Dot. The window opens again by itself whenever Mail Dot starts before setup is complete.
 
 ### 2. Turn on Accessibility for Mail Dot
 
