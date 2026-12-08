@@ -133,7 +133,7 @@ Mail Dot's setup window takes you through each step in order and checks each one
 
 ### 1. Install Mail Dot
 
-Download the installer, a file named like `Mail-Dot-0.4.249.pkg`, from the [Releases page](https://github.com/JGKarlin/maildot/releases); its SHA-256 checksum is in the release notes. Quit Mail, then open the installer and follow it; it will not continue while Mail is open. When it finishes, Mail Dot opens its setup window, Set Up Mail Dot. The window opens again by itself whenever Mail Dot starts before setup is complete.
+Download the installer, a file named like `Mail-Dot-0.4.250.pkg`, from the [Releases page](https://github.com/JGKarlin/maildot/releases); its SHA-256 checksum is in the release notes. Quit Mail, then open the installer and follow it; it will not continue while Mail is open. When it finishes, Mail Dot opens its setup window, Set Up Mail Dot. The window opens again by itself whenever Mail Dot starts before setup is complete.
 
 ### 2. Turn on Accessibility for Mail Dot
 
