@@ -2,6 +2,12 @@
 
 Each release lists what it fixes, what it adds and what it changes, newest first. While Mail Dot is in development, each release replaces the one before it on the [Releases page](https://github.com/JGKarlin/maildot/releases), so this page keeps the record of them all.
 
+## 0.4.252, 9 December 2026
+
+### Fixed
+
+- Mail Dot offers Add to Calendar for an appointment that a conversation agreed over several messages, also when the time given was approximate. When Dot's report lists something decided with a date in it and names no meeting, Mail Dot asks Dot once for the meeting before keeping the report.
+
 ## 0.4.250, 8 December 2026
 
 ### Fixed
