@@ -1,6 +1,6 @@
 # Privacy
 
-Hooner LLC publishes Mail Dot. This page states what Mail Dot does with mail and with data. It applies to Mail Dot 0.4.252 and later, and was last updated on 9 December 2026.
+Hooner LLC publishes Mail Dot. This page states what Mail Dot does with mail and with data. It applies to Mail Dot 0.4.254 and later, and was last updated on 9 December 2026.
 
 ## What Mail Dot collects
 
@@ -28,7 +28,7 @@ Whatever Dot reads, from any account, is handled by OpenAI under the user's Chat
 
 ## What stays on the Mac
 
-Mail Dot keeps its settings, Dot's drafts and reports, and a record of its own actions in the user's macOS account. The Mac's login and disk encryption protect this data. Mail Dot encrypts its search index, described below, and does not separately encrypt the rest. The key that runs the connection is kept in the macOS Keychain.
+Mail Dot keeps its settings, Dot's drafts and reports, words the user has typed for Dot and not yet sent, and a record of its own actions in the user's macOS account. Words not yet sent are not given to Dot, and are dropped once sent, cleared or 14 days old. The Mac's login and disk encryption protect this data. Mail Dot encrypts its search index, described below, and does not separately encrypt the rest. The key that runs the connection is kept in the macOS Keychain.
 
 ## The search index
 

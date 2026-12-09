@@ -2,6 +2,13 @@
 
 Each release lists what it fixes, what it adds and what it changes, newest first. While Mail Dot is in development, each release replaces the one before it on the [Releases page](https://github.com/JGKarlin/maildot/releases), so this page keeps the record of them all.
 
+## 0.4.254, 9 December 2026
+
+### Fixed
+
+- Words you type for Dot are no longer lost when the reply panel closes or you switch to another app before sending them. They come back when the box opens again, until you send them, cancel or empty the box, and they stay on your Mac. This covers the boxes in the reply panel, Draft a Reply and the answer to Dot's question in Mail Dot's window, and Discuss with Dot in the Updates panel.
+- Your own edits of a draft in the reply panel are kept until the draft goes into your message. If Dot writes a newer draft in the meantime, your edit stays as a version of its own.
+
 ## 0.4.252, 9 December 2026
 
 ### Fixed
