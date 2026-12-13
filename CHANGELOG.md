@@ -2,6 +2,16 @@
 
 Each release lists what it fixes, what it adds and what it changes, newest first. While Mail Dot is in development, each release replaces the one before it on the [Releases page](https://github.com/JGKarlin/maildot/releases), so this page keeps the record of them all.
 
+## 0.4.256, 13 December 2026
+
+### Fixed
+
+- If you set up Mail Dot before 4 December, Dot's regular connection check could set the connection's key never to expire but could not tell Mail Dot so, because ChatGPT still held the list of Mail Dot's tools from your setup day. Dot now presses Refresh tools on your Mail Dot plugin's settings page in ChatGPT, and the check completes the next time.
+
+### Changed
+
+- Mail Dot includes OpenAI's tunnel client 0.0.23, in place of 0.0.22.
+
 ## 0.4.254, 9 December 2026
 
 ### Fixed
