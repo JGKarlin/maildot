@@ -2,6 +2,12 @@
 
 Each release lists what it fixes, what it adds and what it changes, newest first. While Mail Dot is in development, each release replaces the one before it on the [Releases page](https://github.com/JGKarlin/maildot/releases), so this page keeps the record of them all.
 
+## 0.4.262, 14 December 2026
+
+### Fixed
+
+- Sending a reply from the Mail Dot panel no longer stops right after Dot's reply goes into the message. Mail Dot now gives Mail a few seconds to show the message's pictures and attachments for the check before sending.
+
 ## 0.4.261, 14 December 2026
 
 ### Fixed
