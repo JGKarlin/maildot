@@ -2,6 +2,19 @@
 
 Each release lists what it fixes, what it adds and what it changes, newest first. While Mail Dot is in development, each release replaces the one before it on the [Releases page](https://github.com/JGKarlin/maildot/releases), so this page keeps the record of them all.
 
+## 0.4.261, 14 December 2026
+
+### Fixed
+
+- The reply panel shows the whole draft. The draft box grows with the draft and the panel scrolls, instead of cutting off the last lines.
+- Opening the Mail Dot panel no longer opens a recipient's address menu in the message.
+- Sending a reply from the Mail Dot panel no longer stops with a recipient's address menu open. Mail Dot no longer opens recipient menus at all; as the reply leaves, Mail's own list of recipients must match the ones you confirmed, or Mail does not send it.
+
+### Added
+
+- When your instruction for revising a draft can be read in clearly different ways, Dot asks you one question, shown above the draft with suggested answers, instead of guessing.
+- Each version of a draft shows what led to it: your words to Dot, Dot's question and your answer. They change as you step through the versions.
+
 ## 0.4.256, 13 December 2026
 
 ### Fixed
