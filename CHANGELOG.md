@@ -2,6 +2,17 @@
 
 Each release lists what it fixes, what it adds and what it changes, newest first. While Mail Dot is in development, each release replaces the one before it on the [Releases page](https://github.com/JGKarlin/maildot/releases), so this page keeps the record of them all.
 
+## 0.4.273, 16 December 2026
+
+### New
+
+- The Drafting Rules tab in Settings is now Drafting. It opens with Drafting Questions: a slider, "Dot asks before drafting", from Less through Balanced to More, sets how readily Dot asks you before it drafts. Balanced is the default. Sending comes next, and your drafting rules last.
+- When connecting a missing plugin in ChatGPT, such as a calendar or a mail account, would have made a draft better, Dot may tell you so in ChatGPT, at most once for each plugin in 30 days.
+
+### Changed
+
+- The Ask Dot button in the line at the top of the message pane now opens and closes the Ask Dot pane.
+
 ## 0.4.271, 16 December 2026
 
 ### Fixed
