@@ -32,7 +32,7 @@ Mail Dot offers Dot only mail worth answering: bulk mail, mailing lists, receipt
 
 ### Answers questions about your mail
 
-Ask Dot opens from Mail Dot's icon in any message's header, just below the date, from the Ask Dot button at the bottom of the Mail Dot window, or anywhere in Mail with Shift-Option-Command-F. It takes a question about your mailbox as a whole: a message to find ("the file Priya sent about the budget") or what your mail says about a matter ("when is the workshop, and who has confirmed?"). Filters narrow it by account, period, direction, correspondent and attachments. Dot answers in sentences, and every statement cites the message it rests on; each citation opens that message, and Mail Dot marks any that Mail does not hold. A line for each account says what Dot searched there, with a filled check where Mail Dot saw the search itself and an outlined one where it has only Dot's word. A history keeps earlier questions and answers.
+Ask Dot opens from the Ask Dot button in the line at the top of the message pane, from the Ask Dot button at the bottom of the Mail Dot window, or anywhere in Mail with Shift-Option-Command-F. It takes a question about your mailbox as a whole: a message to find ("the file Priya sent about the budget") or what your mail says about a matter ("when is the workshop, and who has confirmed?"). Filters narrow it by account, period, direction, correspondent and attachments. Dot answers in sentences, and every statement cites the message it rests on; each citation opens that message, and Mail Dot marks any that Mail does not hold. A line for each account says what Dot searched there, with a filled check where Mail Dot saw the search itself and an outlined one where it has only Dot's word. A history keeps earlier questions and answers.
 
 <p align="center"><img src="docs/images/ask-dot.png" width="408" alt="The Ask Dot bar with a question about a revised budget, an answer with numbered citations, three source messages, and a line for each of three accounts stating what was searched: a Work account with a filled check mark, and a Gmail and an iCloud account with outlined check marks."></p>
 
@@ -42,9 +42,9 @@ Gmail, iCloud and Outlook are searched on the provider's servers through their c
 
 ### Reports on every thread
 
-For each message it handles, Dot reports on the thread: how it began, how it developed, what has been decided, what remains open and who must act. A banner on the message gives the state: "Checking" while Dot decides whether a reply is needed, "Drafting" while it writes, then "Draft ready", "Question for you", "No reply needed", or "Replied" once you have answered, however you did it. Mail you wrote carries no banner.
+For each message it handles, Dot reports on the thread: how it began, how it developed, what has been decided, what remains open and who must act. The line at the top of the message pane, beside Mail's count of messages, gives the state: "Checking" while Dot decides whether a reply is needed, "Drafting" while it writes, then "Draft ready", "Question for you", "No reply needed", or "Replied" once you have answered, however you did it. The line stays in place while the message scrolls, and the state is always shown in full.
 
-The banner's Open Mail Dot button opens the Mail Dot window over the message. It shows the state at the top, beside the ⋯ menu, then what needs you (Dot's question or its draft), then where the matter stands, how the thread got there, any meeting the mail sets with a button that adds it to your calendar, or Update Calendar when the thread moves a meeting already on your calendar, and what Dot did. When you answer Dot's question, the matter moves to Decided at once. The buttons at the bottom fit the state: No Reply Needed, Open in Reply, Discard Draft and Ask Dot on the left, then Call Dot and the settings gear at the right.
+Open Mail Dot, in the same line, opens the Mail Dot window over the message; Ask Dot and Mail's own Summarize button sit beside it. The window shows the state at the top, beside the ⋯ menu, then what needs you (Dot's question or its draft), then where the matter stands, how the thread got there, any meeting the mail sets with a button that adds it to your calendar, or Update Calendar when the thread moves a meeting already on your calendar, and what Dot did. When you answer Dot's question, the matter moves to Decided at once. The buttons at the bottom fit the state: No Reply Needed, Open in Reply, Discard Draft and Ask Dot on the left, then Call Dot and the settings gear at the right.
 
 <p align="center"><img src="docs/images/window-briefing-draft.png" width="288" alt="The Mail Dot window for a single message with Dot's draft ready: the draft, a one-line account of the message, and a note that Dot checked the calendar. The state, Draft ready, and the ⋯ menu are at the top. The bottom row offers Open in Reply, Discard Draft and Ask Dot on the left, and Call Dot and the settings gear on the right."></p>
 
@@ -106,7 +106,7 @@ Apple Mail  <->  Mail Dot on the Mac  <->  tunnel-client  ==outbound==>  OpenAI 
 
 Dot runs in OpenAI's cloud, so the ChatGPT app need not be open for drafting, search or reports. When something in Mail concerns Dot, the helper notifies ChatGPT with a signed message, and Dot wakes, calls the tools it needs and returns its result. Dot's subscriptions to these notifications last a day, and a scheduled task in Dot named Keep connected checks every six hours and renews any that are running out. The ChatGPT app is needed only for setup and for a voice call, which Mail Dot opens before passing Dot the request. The Mac must be awake, logged in and online; requests made while it sleeps wait until it wakes.
 
-Inside the one app are four parts: the Mail extension, which draws the banner, the panel, the window and the settings; a background app, which carries out actions in Mail with the permissions you grant; the helper, which speaks the Model Context Protocol to Dot and keeps Mail Dot's state; and the tunnel client.
+Inside the one app are four parts: the Mail extension, which draws the panel, the window and the settings; a background app, which shows the line at the top of the message pane and carries out actions in Mail with the permissions you grant; the helper, which speaks the Model Context Protocol to Dot and keeps Mail Dot's state; and the tunnel client.
 
 ## Using Mail Dot
 
@@ -133,7 +133,7 @@ Mail Dot's setup window takes you through each step in order and checks each one
 
 ### 1. Install Mail Dot
 
-Download the installer, a file named like `Mail-Dot-0.4.262.pkg`, from the [Releases page](https://github.com/JGKarlin/maildot/releases); its SHA-256 checksum is in the release notes. Quit Mail, then open the installer and follow it; it will not continue while Mail is open. When it finishes, Mail Dot opens its setup window, Set Up Mail Dot. The window opens again by itself whenever Mail Dot starts before setup is complete.
+Download the installer, a file named like `Mail-Dot-0.4.270.pkg`, from the [Releases page](https://github.com/JGKarlin/maildot/releases); its SHA-256 checksum is in the release notes. Quit Mail, then open the installer and follow it; it will not continue while Mail is open. When it finishes, Mail Dot opens its setup window, Set Up Mail Dot. The window opens again by itself whenever Mail Dot starts before setup is complete.
 
 ### 2. Turn on Accessibility for Mail Dot
 

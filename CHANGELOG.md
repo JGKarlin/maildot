@@ -2,6 +2,17 @@
 
 Each release lists what it fixes, what it adds and what it changes, newest first. While Mail Dot is in development, each release replaces the one before it on the [Releases page](https://github.com/JGKarlin/maildot/releases), so this page keeps the record of them all.
 
+## 0.4.270, 16 December 2026
+
+### Changed
+
+- Mail Dot no longer puts a banner in the message or an icon in the message header. Its status and buttons now sit in the line at the top of the message pane, beside Mail's count of messages: the status, such as "Draft ready" or "Question for you", then Open Mail Dot, Ask Dot and Summarize. The line stays in place when the message scrolls.
+
+### Fixed
+
+- Messages with large attachments open quickly again. The banner had made Mail download each message in full every time it was shown.
+- The status is never cut short with dots.
+
 ## 0.4.262, 14 December 2026
 
 ### Fixed
