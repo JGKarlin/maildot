@@ -2,6 +2,12 @@
 
 Each release lists what it fixes, what it adds and what it changes, newest first. While Mail Dot is in development, each release replaces the one before it on the [Releases page](https://github.com/JGKarlin/maildot/releases), so this page keeps the record of them all.
 
+## 0.4.274, 16 December 2026
+
+### Fixed
+
+- Mail Dot no longer makes Mail freeze while Mail downloads messages from the server again. When Mail Dot looks whether you replied to a message from another device, it no longer makes Mail fetch message headers from the server.
+
 ## 0.4.273, 16 December 2026
 
 ### New
