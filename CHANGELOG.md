@@ -2,6 +2,12 @@
 
 Each release lists what it fixes, what it adds and what it changes, newest first. While Mail Dot is in development, each release replaces the one before it on the [Releases page](https://github.com/JGKarlin/maildot/releases), so this page keeps the record of them all.
 
+## 0.4.271, 16 December 2026
+
+### Fixed
+
+- Pressing Summarize in the line at the top of the message pane while scrolled down now brings the message back to its top, so the summary is in view.
+
 ## 0.4.270, 16 December 2026
 
 ### Changed
