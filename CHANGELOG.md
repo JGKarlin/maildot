@@ -2,6 +2,13 @@
 
 Each release lists what it fixes, what it adds and what it changes, newest first. While Mail Dot is in development, each release replaces the one before it on the [Releases page](https://github.com/JGKarlin/maildot/releases), so this page keeps the record of them all.
 
+## 0.4.275, 16 December 2026
+
+### Changed
+
+- Mail Dot's status lines no longer say Dot is drafting, revising or checking before Dot has your request. Until then they say what Mail Dot is waiting for, such as "Waiting for ChatGPT to start Dot", and the line beneath says what comes next. This applies to the reply panel, the Mail Dot window, the line above the message and the Messages list in Settings.
+- Status lines no longer end with "…".
+
 ## 0.4.274, 16 December 2026
 
 ### Fixed
