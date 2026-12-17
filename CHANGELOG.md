@@ -2,6 +2,12 @@
 
 Each release lists what it fixes, what it adds and what it changes, newest first. While Mail Dot is in development, each release replaces the one before it on the [Releases page](https://github.com/JGKarlin/maildot/releases), so this page keeps the record of them all.
 
+## 0.4.277, 17 December 2026
+
+### Fixed
+
+- A message that reaches this Mac already read, such as one you read on your phone while Mail was closed, is checked when you open it, and its status shows above it. Since 0.4.270 such a message showed no status and was never checked. Mail from before automatic replies were turned on is still not drafted automatically.
+
 ## 0.4.275, 16 December 2026
 
 ### Changed
