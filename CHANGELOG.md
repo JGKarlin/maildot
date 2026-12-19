@@ -2,6 +2,12 @@
 
 Each release lists what it fixes, what it adds and what it changes, newest first. While Mail Dot is in development, each release replaces the one before it on the [Releases page](https://github.com/JGKarlin/maildot/releases), so this page keeps the record of them all.
 
+## 0.4.282, 19 December 2026
+
+### Fixed
+
+- A message you have answered reads Replied again, in the inbox and beside your reply in Sent. Since 0.4.270 it could keep its earlier status, such as Draft ready, for example when the reply was sent from a draft made outside Mail or from another device. Mail Dot now reads Mail's own mark of a reply when you select the message.
+
 ## 0.4.279, 18 December 2026
 
 ### Fixed
