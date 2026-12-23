@@ -2,6 +2,12 @@
 
 Each release lists what it fixes, what it adds and what it changes, newest first. While Mail Dot is in development, each release replaces the one before it on the [Releases page](https://github.com/JGKarlin/maildot/releases), so this page keeps the record of them all.
 
+## 0.4.283, 23 December 2026
+
+### Changed
+
+- When an update of Mail Dot changes what Dot keeps for it in ChatGPT (its two handlers and the Keep connected task), a Dot that does not take the change on its connection check is now asked a second way a day later, through a settings request. Mail Dot asks again at growing intervals, six times at most. Until now it only repeated the offer on every check, without end, and a connection set up before 17 November could stay on the old hourly check for weeks. The offer on the check is now spaced out: three times, then once a day for a week, then once a week.
+
 ## 0.4.282, 19 December 2026
 
 ### Fixed
