@@ -2,6 +2,12 @@
 
 Each release lists what it fixes, what it adds and what it changes, newest first. While Mail Dot is in development, each release replaces the one before it on the [Releases page](https://github.com/JGKarlin/maildot/releases), so this page keeps the record of them all.
 
+## 0.4.284, 24 December 2026
+
+### Fixed
+
+- While Dot works on a reply, the reply panel shows one line, such as “Dot is drafting your reply”, and nothing beneath it. Until now a second line beneath it could name a different step, such as “Dot is reading the message”, so the panel seemed to report two things at once. The two lines shown while a request still waits for Dot are unchanged. The step notes Dot sends while it works no longer appear in the panel.
+
 ## 0.4.283, 23 December 2026
 
 ### Changed
