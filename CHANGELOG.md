@@ -2,6 +2,20 @@
 
 Each release lists what it fixes, what it adds and what it changes, newest first. While Mail Dot is in development, each release replaces the one before it on the [Releases page](https://github.com/JGKarlin/maildot/releases), so this page keeps the record of them all.
 
+## 0.4.286, 31 December 2026
+
+### Changed
+
+- The slider Dot asks before drafting, under Drafting in Mail Dot's settings, now sets what Dot checks with you, and no longer only how readily it asks. At every step Dot first reads the thread, your earlier mail and your connected accounts and settles the direction of the reply. At Less it drafts without checking; each step towards More has it confirm more of that direction, and of what it takes to be true, before it drafts anything that is not routine. Every question now says what Dot found and what it would do, with its own choice first.
+- When Dot asks a question about an arriving message, it sends a finished reply for each numbered answer with it. Pressing an answer shows that reply as the draft at once. Until now each answer went back to Dot and the draft came after a second wait. An answer in your own words still goes to Dot.
+- A request you make yourself that Dot has not started is announced to ChatGPT again after one minute. Until now that took five minutes.
+- Dot's report on a thread that records a dated decision shows at once, with its draft. Until now Mail Dot held such a report back while it asked Dot whether the thread holds a meeting. A meeting Dot then names is added to the report, with Add to Calendar.
+
+### Fixed
+
+- A question whose text or answers name a clock time, a price or a decimal, such as 4:30, shows its numbered answers to press. Until now such a question could appear as plain text with a box and no answers.
+- When Dot asks a second question about a message, it receives your answer to its first again. Since 0.4.273 the earlier answer was not passed on, so Dot's next request carried only the newest one.
+
 ## 0.4.284, 24 December 2026
 
 ### Fixed
