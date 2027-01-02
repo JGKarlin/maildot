@@ -2,6 +2,14 @@
 
 Each release lists what it fixes, what it adds and what it changes, newest first. While Mail Dot is in development, each release replaces the one before it on the [Releases page](https://github.com/JGKarlin/maildot/releases), so this page keeps the record of them all.
 
+## 0.4.287, 2 January 2027
+
+### Changed
+
+- The slider Dot asks before drafting, under Drafting in Mail Dot's settings, now sets how far Dot drafts on its own assumptions. Before it writes or asks, Dot looks for every point the reply depends on in the thread, your mail, your calendars, your files and every other source connected to it in ChatGPT, and it never asks about a point that one of them states. The slider decides only what Dot does about a point no source states. At Less it fills each such point with the likeliest answer and drafts. At Balanced it assumes what your sources clearly suggest and asks about the rest. At More it asks about every such point that changes what the reply says. The steps between also weigh what a wrong answer would cost you. Until now the steps followed the kind of reply, and the upper ones had Dot confirm a direction even where your own mail had already settled it.
+- A question from Dot says what it found and where, and what it would assume. Points that belong together come in one question, whose first answer accepts them all.
+- A draft for an arriving message that rests on an assumption of Dot's own says so: the summary line beside the draft ends with the word assuming and the assumption.
+
 ## 0.4.286, 31 December 2026
 
 ### Changed

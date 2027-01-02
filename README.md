@@ -20,7 +20,7 @@ Mail Dot joins the two. Mail remains the place where mail is read, sorted and se
 
 When an important message arrives, or when you open one, Mail Dot offers it to Dot. Dot reads the thread, earlier mail with the same person, your calendar and any other sources connected to it in ChatGPT, and writes a reply in the language of the message. The draft waits in Mail Dot's panel in the reply window, where you insert it, save it to Drafts or send it, and can ask Dot to revise it in a sentence or by voice. When your instruction can be read in clearly different ways, Dot asks you one question first. Each version of the draft is kept, and Version ‹ n of N › steps through them, each with the words and answers that led to it. Words you type for Dot, and your own edits to a draft, are kept until you use them, even if you close the panel.
 
-Where the context does not settle the reply, Dot asks one question with concrete answers, and a single press answers it. Mail Dot keeps your answer so that Dot does not ask again, and shows a draft already written before any question. How readily Dot asks is yours to set: under Drafting in Mail Dot's settings, a slider, Dot asks before drafting, runs from Less through Balanced, the default, to More.
+Where the context does not settle the reply, Dot asks one question with concrete answers, and a single press answers it. Mail Dot keeps your answer so that Dot does not ask again, and shows a draft already written before any question. Dot never asks about a point that one of its sources states. How far it drafts on its own assumptions about the rest, or checks them with you first, is yours to set: under Drafting in Mail Dot's settings, a slider, Dot asks before drafting, runs from Less through Balanced, the default, to More.
 
 <p align="center"><img src="docs/images/reply-question.png" width="312" alt="Mail Dot's panel in a reply window with the state Dot has a question: Tanaka proposes Thursday at 15:00, but the calendar shows a faculty meeting until 15:30. Three suggested answers and a fourth choice, Something else, follow. Insert, Save Draft, Send and No Reply are at the bottom, with the settings gear at the bottom right."></p>
 
@@ -135,7 +135,7 @@ Mail Dot's setup window takes you through each step in order and checks each one
 
 ### 1. Install Mail Dot
 
-Download the installer, a file named like `Mail-Dot-0.4.286.pkg`, from the [Releases page](https://github.com/JGKarlin/maildot/releases); its SHA-256 checksum is in the release notes. Quit Mail, then open the installer and follow it; it will not continue while Mail is open. When it finishes, Mail Dot opens its setup window, Set Up Mail Dot. The window opens again by itself whenever Mail Dot starts before setup is complete.
+Download the installer, a file named like `Mail-Dot-0.4.287.pkg`, from the [Releases page](https://github.com/JGKarlin/maildot/releases); its SHA-256 checksum is in the release notes. Quit Mail, then open the installer and follow it; it will not continue while Mail is open. When it finishes, Mail Dot opens its setup window, Set Up Mail Dot. The window opens again by itself whenever Mail Dot starts before setup is complete.
 
 ### 2. Turn on Accessibility for Mail Dot
 
